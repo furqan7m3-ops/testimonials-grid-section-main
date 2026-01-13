@@ -6,8 +6,20 @@
      box-sizing: border-box;
  }
 
+ :root{
+    --bg-color:hsl(214, 17%, 92%);
+    --card1-color: hsl(263, 55%, 52%);
+    --card2-color:hsl(217, 19%, 35%);
+    --card3-color: white;
+    --card4-color:white;
+    --card5-color:hsl(219, 29%, 14%);
+    --text-light:hsl(214, 17%, 92%);
+    --text-dark:hsl(217, 19%, 35%);
+    --image-border-color:hsl(264, 82%, 80%);
+ }
  body {
      font-family: 'Barlow Semi Condensed', sans-serif;
+     background-color: var(--bg-color);
  }
 
  .attribution {
@@ -19,7 +31,106 @@
      color: hsl(228, 45%, 44%); 
  }
 
+ .wrapper{
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+ }
+
+ .testimonial-profile > p:first-child{
+    margin-bottom: 0.2rem;
+ }
+
  .testimonial-cards{
     display: grid;
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas: 
+    "card1 card1 card2 card5"
+    "card3 card4 card4 card5";
+    padding:2.5rem;
+    gap: 1rem 1.5rem;
+ }
+
+ .testimonial{
+    border-radius: 10px;
+    padding: 1.5rem;
+ }
+ 
+ .quote-title{
+    font-size: 1.2rem;
+ }
+
+ .testimonial > blockquote > p:first-child{
+    font-weight: 500;
+    margin-block: 1rem;
+ }
+
+ .wrapper-img > img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%;
+    width: 30px;
+ }
+
+ .wrapper-img::before{
+    content: '';
+    display: block;
+    position: absolute;
+    background-color: var(--image-border-color);
+    border-radius: 50%;
+    padding:1rem;
+    z-index: -1;
+    width: 30px;
+    height: auto;
+    border: 2px solid black;
     
+ }
+ .testimonial:nth-child(1){
+    background-color: var(--card1-color);
+    background-image: url('./images/bg-pattern-quotation.svg');
+    background-repeat: no-repeat;
+    background-position: top 0.5rem right 1.5rem;
+    color:var(--text-light);
+    grid-area: card1;
+ }
+
+ 
+ .testimonial:nth-child(2){
+    background-color: var(--card2-color);
+    color: var(--text-light);
+    grid-area: card2;
+ }
+
+ .testimonial:nth-child(2) > .quote-title{
+    font-weight: 400;
+    color:white;
+ }
+
+ 
+ .testimonial:nth-child(3){
+    background-color: var(--card4-color);
+    color: var(--text-dark);
+   grid-area: card3;
+ }
+
+ .testimonial:nth-child(3) > .quote-title{
+    font-weight: 400;
+ }
+ 
+ .testimonial:nth-child(4){
+    background-color: var(--card5-color);
+    color: var(--text-light);
+    grid-area: card4;
+ }
+
+  .testimonial:nth-child(4) > .quote-title{
+    font-weight: 400;
+  }
+
+ .testimonial:nth-child(5){
+    background-color: var(--card3-color);
+    color: var(--text-dark);
+    grid-area: card5;
  }
