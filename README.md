@@ -25,7 +25,6 @@ Users should be able to:
 #### Desktop Version
 ![](./screenshot_desktop.jpeg)
 
----
 #### Mobile Version
 ![](./screenshot_mobile.jpeg)
 
