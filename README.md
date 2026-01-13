@@ -22,13 +22,13 @@ Users should be able to:
 - View the optimal layout for the site depending on their device's screen size
 
 ### Screenshot
-Desktop Version
+#### Desktop Version
 ![](./screenshot_desktop.jpeg)
 
 ---
-
+#### Mobile Version
 ![](./screenshot_mobile.jpeg)
-Mobile Version
+
 ### Links
 
 - Solution URL: [Click here](https://github.com/furqan7m3-ops/testimonials-grid-section-main.git)
