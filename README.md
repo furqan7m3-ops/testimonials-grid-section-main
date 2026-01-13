@@ -31,7 +31,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [Click here](https://github.com/furqan7m3-ops/testimonials-grid-section-main.git)
-- Live Site URL: [Click here](https://your-live-site-url.com)
+- Live Site URL: [Click here](https://testimonials-grid-section-main-eta-three.vercel.app/)
 
 ## My process
 
