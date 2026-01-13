@@ -45,7 +45,7 @@
  .testimonial-cards{
     display: grid;
     grid-template-rows: repeat(2, 1fr);
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, auto);
     grid-template-areas:
     "card1 card1 card2 card5"
     "card3 card4 card4 card5";
@@ -104,7 +104,7 @@
  .testimonial:nth-child(3){
     background-color: var(--card4-color);
     color: var(--text-dark);
-   grid-area: card3;
+    grid-area: card3;
  }
 
  .testimonial:nth-child(3) > .quote-title{
@@ -125,4 +125,34 @@
     background-color: var(--card3-color);
     color: var(--text-dark);
     grid-area: card5;
+ }
+
+ @media screen and (max-width:920px){
+    .testimonial-cards{
+      grid-template-columns: repeat(2,1fr);
+      grid-template-rows: repeat(3, auto);
+      grid-template-areas: 
+      "card1 card3"
+      "card2 card5"
+      "card4 ."
+    }
+ }
+
+ @media screen and (max-width:720px){
+   :root{
+      font-size: 12px;
+   }
+ }
+
+ @media screen and (max-width:450px){
+      .testimonial-cards{
+            grid-template-columns: repeat(1,auto);
+            grid-template-rows: repeat(5,auto);
+            grid-template-areas: 
+            "card1"
+            "card2"
+            "card3"
+            "card4"
+            "card5";
+      }
  }
